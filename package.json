@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "typecheck": "npm run typecheck --prefix admin && npm run typecheck --prefix tapango",
+    "typecheck:watch": "npm run typecheck:watch --prefix admin",
+    "typecheck:mobile": "npm run typecheck --prefix tapango",
+    "typecheck:admin": "npm run typecheck --prefix admin"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "expo": "^53.0.20"
+  }
+}
